@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-111616-6A07-TripodOddGrowth",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a5b27ee252ea8c3a6effee4bb77efd4c7a001b9874873a989c7fb5ba1c2f20a0",
+      "source": {
+        "revision": "e4afcdfeeb5c3463a9c76f809151ba57569d1904",
+        "path": "README.md",
+        "sha256": "bac246abef71021723d420d20e4152f7e0729c2d63c6a3fb6b10594b711d2499",
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 9, Conjecture 3.3, odd growth",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
+      },
+      "reading": {
+        "en": {
+          "statement": "Writing $a(N)=[q^N]F_{-1,-1,-1}(q)$, one has $-a(2N+3)>-a(2N+1)$ for every $N\\ge1$.",
+          "title": "Strict growth of the negated odd coefficients of the all-negative ordinary tripod series",
+          "value": "Determine the coefficient assertion for strict growth of the negated odd coefficients of the all-negative ordinary tripod series in every degree."
+        },
+        "zh": {
+          "statement": "记 $a(N)=[q^N]F_{-1,-1,-1}(q)$。对每个 $N\\ge1$，有 $-a(2N+3)>-a(2N+1)$。",
+          "title": "普通全负号三叉分拆级数奇次系数取负后的严格增长",
+          "value": "判定该级数在全部指定次数上的系数性质。"
+        }
+      }
+    }
+  }
 }
