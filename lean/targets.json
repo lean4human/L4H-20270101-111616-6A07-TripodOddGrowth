@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "a5b27ee252ea8c3a6effee4bb77efd4c7a001b9874873a989c7fb5ba1c2f20a0",
-      "source": {
-        "revision": "e4afcdfeeb5c3463a9c76f809151ba57569d1904",
-        "path": "README.md",
-        "sha256": "bac246abef71021723d420d20e4152f7e0729c2d63c6a3fb6b10594b711d2499",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Section 3, page 9, Conjecture 3.3, odd growth",
-        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
-      },
       "reading": {
         "en": {
           "statement": "Writing $a(N)=[q^N]F_{-1,-1,-1}(q)$, one has $-a(2N+3)>-a(2N+1)$ for every $N\\ge1$.",
@@ -36,7 +23,44 @@
           "title": "普通全负号三叉分拆级数奇次系数取负后的严格增长",
           "value": "判定该级数在全部指定次数上的系数性质。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The first comparison is between degrees three and five. This is a strict inequality independent of merely proving the sign.",
+        "correspondence": {
+          "conclusion": "Writing $a(N)=[q^N]F_{-1,-1,-1}(q)$, one has $-a(2N+3)>-a(2N+1)$ for every $N\\ge1$.",
+          "correspondence": "The first comparison is between degrees three and five. This is a strict inequality independent of merely proving the sign.",
+          "definitions": "Use formal series over the integers, with $(u;q)_r=\\prod_{j=0}^{r-1}(1-uq^j)$ and the coefficientwise infinite version. All signs are in $\\{1,-1\\}$. The ordinary family is $F_{a,b,c}=\\sum_{m,n\\ge0}q^{m+n}/((aq;q)_m(bq;q)_n(cq^{m+n+1};q)_\\infty)$. The even and mixed families are obtained by replacing the denominator in this expression by $(aq^2;q^2)_m(bq^2;q^2)_n(cq^{2m+2n+1};q^2)_\\infty$ and the numerator by $q^{2m+2n}$ and $q^{m+2n}$, respectively.",
+          "hypotheses": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+          "reviewer": "site-review-3jEPazd80389E-2c7tw_DsiztiN0PypiDMIKrz9VN2c",
+          "scope": "All quantifiers in the source passage are preserved, including lower bounds on degrees and parity restrictions.",
+          "source_statement": "Writing $a(N)=[q^N]F_{-1,-1,-1}(q)$, one has $-a(2N+3)>-a(2N+1)$ for every $N\\ge1$."
+        },
+        "dependencies": "The target imports Mathlib's integer formal power series. All infinite source expressions are read at each coefficient degree by a finite sum and product.",
+        "domains": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+        "evidence": {
+          "audit_sha256": "fb132401c05438afbd772109b8e85a59426f6a62fba22cc9df0e90b72ddb3259",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4a1bc0ddb1aa66e466bfcf9ccaee4519ffe84b56a0b5c6467949a475f887f498"
+        },
+        "nonvacuity": "The constant coefficient of each of the three signed families is one. The stated finite computations reproduce the first eight coefficients.",
+        "preparer": "site-publication-e4afcdfeeb5c3463a9c76f809151ba57569d1904",
+        "reviewer": "site-review-3jEPazd80389E-2c7tw_DsiztiN0PypiDMIKrz9VN2c",
+        "source_sha256": "bac246abef71021723d420d20e4152f7e0729c2d63c6a3fb6b10594b711d2499",
+        "target_digest": "a5b27ee252ea8c3a6effee4bb77efd4c7a001b9874873a989c7fb5ba1c2f20a0"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 9, Conjecture 3.3, odd growth",
+        "path": "README.md",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui.",
+        "revision": "e4afcdfeeb5c3463a9c76f809151ba57569d1904",
+        "sha256": "bac246abef71021723d420d20e4152f7e0729c2d63c6a3fb6b10594b711d2499"
+      },
+      "state": "ready",
+      "target_digest": "a5b27ee252ea8c3a6effee4bb77efd4c7a001b9874873a989c7fb5ba1c2f20a0"
     }
   }
 }
