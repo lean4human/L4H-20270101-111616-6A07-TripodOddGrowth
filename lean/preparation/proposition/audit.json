@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first comparison is one versus four after negating the coefficients at degrees three and five.",
+      "clause": "odd-growth",
+      "conclusion": "The negated values strictly increase along those odd degrees.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "Finite truncation leaves the compared coefficients unchanged. Weighted rows use the displayed product with the specified spacing.",
+      "hypotheses": "The coefficient is taken from the stated sign specialization of the source series, with the degree bounds in the exact conjecture.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "Consecutive odd degrees starting with degree three in the ordinary all-negative series.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The finite checks leave the conjecture's unbounded domain intact.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4a1bc0ddb1aa66e466bfcf9ccaee4519ffe84b56a0b5c6467949a475f887f498",
+  "repository": "lean4human/L4H-20270101-111616-6A07-TripodOddGrowth",
+  "reviewer_operation": "site-review-3jEPazd80389E-2c7tw_DsiztiN0PypiDMIKrz9VN2c",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns consecutive odd degrees starting with degree three in the ordinary all-negative series. The negated values strictly increase along those odd degrees. The first comparison is one versus four after negating the coefficients at degrees three and five. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "bac246abef71021723d420d20e4152f7e0729c2d63c6a3fb6b10594b711d2499",
+  "target_id": "proposition"
+}
